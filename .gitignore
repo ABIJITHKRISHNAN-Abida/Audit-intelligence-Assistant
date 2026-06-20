@@ -1,0 +1,32 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment files
+.env
+
+# Logs
+logs/
+
+# Mac
+.DS_Store
+
+# Node
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# Databases
+*.db
+*.sqlite3
+
+# AI artifacts
+models/
+checkpoints/
+chroma_db/
+faiss_index/
